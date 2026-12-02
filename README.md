@@ -1,4 +1,4 @@
-SIMULADOR LORENA FINANCEIRA
+SIMULADOR 
 ===========================
 
 PARA USAR (quem recebe o programa)
